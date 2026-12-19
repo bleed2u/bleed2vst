@@ -4,6 +4,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/bleed2u/bleed2vst/releases/latest"><img src="https://img.shields.io/badge/СКАЧАТЬ-ПОСЛЕДНИЙ%20РЕЛИЗ-E2231A?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать последний релиз"></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-222222?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 и 11">
   <img src="https://img.shields.io/badge/Plugin-VST3-222222?style=for-the-badge" alt="VST3">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-222222?style=for-the-badge" alt="Лицензия AGPL-3.0"></a>

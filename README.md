@@ -1,96 +1,96 @@
-<!-- Add your images to docs/ using the filenames below. -->
+<!-- Добавь изображения в папку docs/ под указанными ниже именами. -->
 <p align="center">
-  <img src="docs/banner.png" alt="bleed2vst banner" width="100%">
+  <img src="docs/banner.png" alt="Баннер bleed2vst" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-222222?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-222222?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 и 11">
   <img src="https://img.shields.io/badge/Plugin-VST3-222222?style=for-the-badge" alt="VST3">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-222222?style=for-the-badge" alt="AGPL-3.0 license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-222222?style=for-the-badge" alt="Лицензия AGPL-3.0"></a>
 </p>
 
 <p align="center">
-  **A simple YouTube-to-sample plugin for FL Studio.**<br>
-  Paste a link, get the audio, BPM and key — then drag the sample into your project.
+  **Простой плагин для загрузки аудио с YouTube прямо в FL Studio.**<br>
+  Вставь ссылку, получи аудио, BPM и тональность — и перетащи сэмпл в свой проект.
 </p>
 
 <p align="center">
-  <img src="docs/screenshot.png" alt="bleed2vst plugin screenshot" width="520">
+  <img src="docs/screenshot.png" alt="Скриншот плагина bleed2vst" width="520">
 </p>
 
-## Features
+## Возможности
 
-- Download audio from YouTube as WAV or MP3.
-- Detect the sample's BPM and musical key.
-- Show Camelot notation and the relative key.
-- Drag samples directly into FL Studio.
-- Drop your own audio files to analyse them.
-- yt-dlp, FFmpeg and Node.js are included in the installer.
+- Загрузка аудио с YouTube в форматах WAV и MP3.
+- Определение BPM и музыкальной тональности сэмпла.
+- Отображение обозначения Camelot и родственной тональности.
+- Перетаскивание сэмплов прямо в FL Studio.
+- Анализ собственных аудиофайлов.
+- yt-dlp, FFmpeg и Node.js уже включены в установщик.
 
-## Download & install
+## Скачать и установить
 
-1. Download the latest `bleed2vst-installer` from [Releases](../../releases/latest).
-2. Close FL Studio and run the installer.
-3. In FL Studio, open **Options → Manage plugins → Find installed plugins**.
-4. Find **bleed2vst** and add it to a mixer track.
+1. Скачай последнюю версию установщика `bleed2vst-installer` со страницы [Releases](../../releases/latest).
+2. Закрой FL Studio и запусти установщик.
+3. В FL Studio открой **Options → Manage plugins → Find installed plugins**.
+4. Найди **bleed2vst** и добавь плагин на канал микшера.
 
-**Requirements:** Windows 10/11 (64-bit) and FL Studio 20 or later. Other VST3 hosts may work too.
+**Требования:** Windows 10/11 (64-bit) и FL Studio 20 или новее. Плагин также может работать в других VST3-хостах.
 
-> **Note:** The installer is not code-signed. Windows may show a SmartScreen warning. Only run installers downloaded from this repository's Releases page.
+> **Внимание:** Установщик не имеет цифровой подписи, поэтому Windows может показать предупреждение SmartScreen. Запускай установщики только со страницы Releases этого репозитория.
 
-## How to use
+## Как пользоваться
 
-1. Open bleed2vst in FL Studio.
-2. Paste a YouTube link.
-3. Wait for the download and analysis to finish.
-4. Drag the sample into your project.
+1. Открой bleed2vst в FL Studio.
+2. Вставь ссылку на YouTube.
+3. Дождись окончания загрузки и анализа.
+4. Перетащи готовый сэмпл в свой проект.
 
 <p align="center">
-  <img src="docs/drop.png" alt="Dropping an audio file into bleed2vst" width="420">
+  <img src="docs/drop.png" alt="Перетаскивание аудиофайла в bleed2vst" width="420">
 </p>
 
-You can also drag a local WAV, MP3, FLAC, OGG or AIFF file onto the plugin to analyse it.
+Также можно перетащить на плагин локальный файл WAV, MP3, FLAC, OGG или AIFF — bleed2vst проанализирует его.
 
-## Where files are stored
+## Где хранятся файлы
 
-| Item | Location |
+| Что | Расположение |
 | --- | --- |
-| VST3 plugin | `C:\\Program Files\\Common Files\\VST3\\bleed2vst.vst3` |
-| Downloaded samples | `Documents\\Image-Line\\FL Studio\\Audio\\bleed2vst` |
-| yt-dlp files | `%APPDATA%\\bleed2vst` |
+| VST3-плагин | `C:\\Program Files\\Common Files\\VST3\\bleed2vst.vst3` |
+| Загруженные сэмплы | `Documents\\Image-Line\\FL Studio\\Audio\\bleed2vst` |
+| Файлы yt-dlp | `%APPDATA%\\bleed2vst` |
 
-## Build
+## Сборка проекта
 
-### GitHub Actions
+### Через GitHub Actions
 
-Push to `main` to start the **Build installer** workflow. When it finishes, open the workflow run and download the installer from **Artifacts**.
+Отправь изменения в ветку `main`, чтобы запустить workflow **Build installer**. После завершения открой запуск workflow и скачай установщик из раздела **Artifacts**.
 
-To publish a release, push a version tag (for example, `v1.0.0`).
+Чтобы опубликовать релиз, отправь тег версии, например `v1.0.0`.
 
-### Build locally
+### Локальная сборка
 
-You need Visual Studio 2022 with the C++ workload, CMake 3.22+, Node.js 18+ and Inno Setup 6.
+Понадобятся Visual Studio 2022 с компонентами для разработки на C++, CMake 3.22+, Node.js 18+ и Inno Setup 6.
 
 ```powershell
 cmake -B build -A x64
 cmake --build build --config Release --target Bleed2VST_VST3
-powershell -File installer\build.ps1
+powershell -File installer\\build.ps1
 ```
 
-The installer will be created in `installer\\Output\\`.
+Готовый установщик появится в папке `installer\\Output\\`.
 
-## Project structure
+## Структура проекта
 
-| Folder / file | Description |
+| Папка / файл | Описание |
 | --- | --- |
-| `source/` | VST3 plugin source code |
-| `engine/` | BPM and key analysis |
-| `installer/` | Windows installer files |
-| `.github/workflows/` | GitHub Actions build workflow |
-| `docs/` | README banner and screenshots |
+| `source/` | Исходный код VST3-плагина |
+| `engine/` | Анализ BPM и тональности |
+| `installer/` | Файлы установщика для Windows |
+| `.github/workflows/` | Сценарии сборки GitHub Actions |
+| `docs/` | Баннер и скриншоты для README |
 
-## License
+## Лицензия
 
-[AGPL-3.0](LICENSE). This project is based on [Snag](https://github.com/sethhs/snag); see [NOTICE](NOTICE).
+[AGPL-3.0](LICENSE). Проект основан на [Snag](https://github.com/sethhs/snag); подробности — в файле [NOTICE](NOTICE).
 
-<sub>bleed2vst is not affiliated with or endorsed by Image-Line, YouTube or Google. Only download audio you have the right to use.</sub>
+<sub>bleed2vst не связан с Image-Line, YouTube или Google и не поддерживается этими компаниями. Загружай только те аудиоматериалы, на использование которых у тебя есть права.</sub>

@@ -1,0 +1,12 @@
+bleed2vst is free software (AGPL-3.0). It is based on Snag by sethhs, https://github.com/sethhs/snag (AGPL-3.0).
+
+It ships these free programs inside the plugin folder:
+
+- yt-dlp (Unlicense / public domain) - downloads the audio. https://github.com/yt-dlp/yt-dlp
+- FFmpeg (GPL) - converts the audio. Source: https://ffmpeg.org/download.html
+- Node.js (MIT) - runs the BPM/key engine. https://nodejs.org
+- Essentia.js (AGPL-3.0) - the BPM/key analysis. Source: https://github.com/MTG/essentia.js
+- JUCE (AGPL-3.0) - the plugin framework. https://juce.com
+
+Only download audio you have the right to use. bleed2vst keeps its own copy of yt-dlp in %APPDATA%\bleed2vst
+and updates it once a week, because YouTube changes often break older versions.

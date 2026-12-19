@@ -1,0 +1,3 @@
+bleed2vst is a modified version of Snag (https://github.com/sethhs/snag), Copyright (c) sethhs, AGPL-3.0.
+Changes: renamed to bleed2vst, new black-and-white interface, new installer and CI build.
+The audio logic (download, BPM and key detection, drag and drop) is unchanged.

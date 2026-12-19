@@ -89,8 +89,4 @@ powershell -File installer\\build.ps1
 | `.github/workflows/` | Сценарии сборки GitHub Actions |
 | `docs/` | Баннер и скриншоты для README |
 
-## Лицензия
-
-[AGPL-3.0](LICENSE). Проект основан на [Snag](https://github.com/sethhs/snag); подробности — в файле [NOTICE](NOTICE).
-
 <sub>bleed2vst не связан с Image-Line, YouTube или Google и не поддерживается этими компаниями. Загружай только те аудиоматериалы, на использование которых у тебя есть права.</sub>
